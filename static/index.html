@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>استضافة بوتات تليجرام</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <b>🤖 استضافة البوتات</b><span class="sp"></span>
+  <span id="who" class="mut"></span>
+  <button id="pwBtn" class="s hide">🔑</button>
+  <button id="outBtn" class="s hide">خروج</button>
+</header>
+<div id="banner" class="banner hide"></div>
+<main>
+  <section id="auth" class="card narrow hide">
+    <h2 id="authTitle">تسجيل الدخول</h2>
+    <label>اسم المستخدم</label><input id="u" autocomplete="username" autocapitalize="off" dir="ltr">
+    <label>كلمة المرور</label><input id="p" type="password" autocomplete="current-password" dir="ltr">
+    <div id="inviteBox" class="hide"><label>كود الدعوة</label><input id="inv" dir="ltr"></div>
+    <div id="err" class="err"></div>
+    <button id="go" class="wide">دخول</button>
+    <a href="#" id="swap" class="mut">ليس لديك حساب؟ سجّل</a>
+  </section>
+
+  <section id="dash" class="hide">
+    <nav class="tabs"><button data-tab="bots" class="on">بوتاتي</button><button data-tab="admin" id="adminTab" class="hide">الإدارة</button></nav>
+    <div id="botsView">
+      <div class="row"><h2>بوتاتي</h2><span class="sp"></span><button id="addBtn">+ إضافة بوت</button></div>
+      <div id="bots"></div>
+    </div>
+    <div id="adminView" class="hide"></div>
+  </section>
+</main>
+
+<dialog id="dlg"><form method="dialog" id="frm"><h3 id="dTitle"></h3><div id="dBody"></div><div id="dErr" class="err"></div>
+  <div class="row"><button type="button" id="dSave">حفظ</button><button type="button" id="dCancel" class="s">إلغاء</button></div></form></dialog>
+<dialog id="logDlg"><h3>السجل</h3><pre id="logs"></pre><button id="logClose" class="s">إغلاق</button></dialog>
+<dialog id="pwDlg"><h3>تغيير كلمة المرور</h3>
+  <label>الحالية</label><input id="po" type="password" dir="ltr"><label>الجديدة (8 أحرف+)</label><input id="pn" type="password" dir="ltr">
+  <div id="pErr" class="err"></div><div class="row"><button id="pSave">تغيير</button><button id="pCancel" class="s">إلغاء</button></div></dialog>
+<script src="/static/app.js"></script>
+</body>
+</html>
